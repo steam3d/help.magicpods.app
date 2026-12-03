@@ -1,3 +1,33 @@
+## 2.0.100.0 (03-12-2026)
+
+Added support for Beats 360.
+
+Beats 360 features:
+
+- Configure actions for pressing and holding the earbuds.
+- Noise cancellation control.
+- Adjust the volume of earbud sounds.
+- And more.
+
+Fixed:
+
+- Widget appearance now matches the Windows 26H2 update.
+- A minor memory leak that occurred during prolonged app usage.
+- An issue that could cause the app to crash when connecting multiple pairs of Beats earbuds.
+
+For MagicAAP users:
+
+The feature management system has been completely redesigned, with new features added:
+
+- Equalizer.
+- Earbud button remapping.
+- Enable "Off" mode.
+- Adjust volume using gestures.
+- Control noise levels in "Adaptive" mode.
+- And more.
+
+Improved translations in all languages.
+
 ## 2.0.99.0 (21-09-2026)
 
 Introducing support for the new AirPods 5.
